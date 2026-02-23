@@ -1,3 +1,9 @@
+# Forcer l'utilisation de index.html comme page d'accueil
+DirectoryIndex index.html
+
+# Masquer la liste des fichiers du répertoire
+Options -Indexes
+
 RewriteEngine On
 RewriteBase /cio/
 RewriteRule ^index\.html$ - [L]
