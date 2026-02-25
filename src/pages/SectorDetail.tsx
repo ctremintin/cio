@@ -19,12 +19,12 @@ interface SectorData {
 const SECTORS_DATA: Record<string, SectorData> = {
   "immobilier-logement-social": {
     name: "Immobilier & Logement Social",
-    hook: "Réinventer la proximité par la donnée patrimoniale.",
-    description: "Accompagner les bailleurs sociaux et acteurs de l'immobilier public dans leur transformation numérique et l'optimisation de leur gestion patrimoniale.",
+    hook: "Réinventer la proximité par la maîtrise de la DATA patrimoniale.",
+    description: "Accompagner les bailleurs sociaux et acteurs de l'immobilier public dans l'exploitation de leurs données pour optimiser la gestion patrimoniale et la relation locataire.",
     expertises: [
-      { icon: ShieldCheck, title: "Gouvernance de la donnée patrimoniale", desc: "Structurer et sécuriser les flux de données entre les outils de gestion locative et les plateformes collaboratives." },
-      { icon: BrainCircuit, title: "IA au service de la relation locataire", desc: "Déploiement d'assistants intelligents pour automatiser le traitement des sollicitations et améliorer la satisfaction." },
-      { icon: Workflow, title: "Optimisation des processus de maintenance", desc: "Digitalisation des états des lieux et des interventions techniques pour une meilleure réactivité terrain." }
+      { icon: ShieldCheck, title: "Gouvernance de la DATA patrimoniale", desc: "Structurer et sécuriser les flux de données entre les outils de gestion locative et les plateformes collaboratives." },
+      { icon: BrainCircuit, title: "IA & Analyse Locataire", desc: "Déploiement d'IA nourries par vos données métiers pour automatiser le traitement des sollicitations et améliorer la satisfaction." },
+      { icon: Workflow, title: "Maintenance Pilotée par la Donnée", desc: "Digitalisation des interventions techniques et exploitation des données terrain pour une maintenance prédictive et réactive." }
     ],
     leads: [
       {
@@ -47,12 +47,12 @@ const SECTORS_DATA: Record<string, SectorData> = {
   },
   "secteur-public": {
     name: "Secteur Public",
-    hook: "Une administration agile au service de l'intérêt général.",
-    description: "Moderniser l'action publique par l'intelligence d'organisation et la maîtrise des outils collaboratifs souverains.",
+    hook: "Une administration agile pilotée par la DATA.",
+    description: "Moderniser l'action publique par l'intelligence d'organisation et l'exploitation rigoureuse des données administratives au service de l'intérêt général.",
     expertises: [
-      { icon: ShieldCheck, title: "Souveraineté & Sécurité", desc: "Accompagnement vers des solutions collaboratives respectant les contraintes de sécurité et de souveraineté nationale." },
-      { icon: BrainCircuit, title: "IA & Productivité Administrative", desc: "Simplification des tâches administratives complexes grâce à l'IA générative et l'automatisation no-code." },
-      { icon: Workflow, title: "Design de services publics", desc: "Refonte des parcours usagers et agents pour une administration plus agile et transparente." }
+      { icon: ShieldCheck, title: "Gouvernance & Souveraineté DATA", desc: "Sécurisation des flux de données sensibles et accompagnement vers des solutions collaboratives souveraines." },
+      { icon: BrainCircuit, title: "IA & Intelligence Administrative", desc: "Simplification des tâches complexes grâce à l'IA générative alimentée par vos référentiels métiers." },
+      { icon: Workflow, title: "Design de Services par la Donnée", desc: "Analyse des parcours usagers par les données pour une administration plus agile, transparente et efficace." }
     ],
     leads: [
       {
@@ -75,12 +75,12 @@ const SECTORS_DATA: Record<string, SectorData> = {
   },
   "industrie-eti": {
     name: "Industrie & ETI",
-    hook: "L'excellence opérationnelle par l'alignement numérique.",
-    description: "Accélérer la performance industrielle par l'alignement des flux d'information et l'automatisation des processus métiers.",
+    hook: "L'excellence industrielle par l'intelligence des données.",
+    description: "Accélérer la performance des ETI par l'alignement des flux d'information et l'exploitation systématique de la DATA métier.",
     expertises: [
-      { icon: Workflow, title: "Supply Chain Digitale", desc: "Optimisation de la visibilité et de la collaboration tout au long de la chaîne de valeur." },
-      { icon: BrainCircuit, title: "IA & Maintenance Prédictive", desc: "Exploitation des données pour anticiper les pannes et optimiser les cycles de production." },
-      { icon: ShieldCheck, title: "Sécurisation du Savoir-faire", desc: "Protection de la propriété intellectuelle dans les outils de partage documentaire." }
+      { icon: Workflow, title: "Supply Chain Pilotée par la DATA", desc: "Optimisation de la visibilité et de la collaboration par l'analyse en temps réel des flux de données." },
+      { icon: BrainCircuit, title: "IA & Maintenance Intelligente", desc: "Exploitation des données de production pour anticiper les pannes et optimiser les cycles industriels." },
+      { icon: ShieldCheck, title: "Sécurisation du Patrimoine DATA", desc: "Protection de la propriété intellectuelle et des données critiques dans vos outils collaboratifs." }
     ],
     leads: [
       {
@@ -103,12 +103,12 @@ const SECTORS_DATA: Record<string, SectorData> = {
   },
   "luxe-retail": {
     name: "Luxe & Retail",
-    hook: "L'organisation au service de l'exceptionnel.",
-    description: "Sublimer l'expérience client et collaborateur par une organisation agile et des outils digitaux d'exception.",
+    hook: "L'organisation au service de l'exceptionnel et de la DATA.",
+    description: "Sublimer l'expérience client par une organisation agile et une exploitation fine des données de vente et de comportement.",
     expertises: [
-      { icon: Users, title: "Client Experience 360", desc: "Unification des données clients pour une personnalisation poussée en boutique et en ligne." },
-      { icon: Workflow, title: "Agilité Retail", desc: "Optimisation de la communication entre le siège et les points de vente." },
-      { icon: BrainCircuit, title: "IA & Merchandising", desc: "Aide à la décision pour l'assortiment et la gestion des stocks via l'intelligence artificielle." }
+      { icon: Users, title: "Client Experience & DATA 360", desc: "Unification et analyse des données clients pour une personnalisation poussée en boutique et en ligne." },
+      { icon: Workflow, title: "Agilité Retail par la Donnée", desc: "Optimisation de la communication siège-boutiques fondée sur l'analyse des flux opérationnels." },
+      { icon: BrainCircuit, title: "IA & Merchandising Prédictif", desc: "Aide à la décision pour l'assortiment et les stocks via l'IA nourrie par vos historiques de vente." }
     ],
     leads: [
       {
@@ -133,12 +133,12 @@ const SECTORS_DATA: Record<string, SectorData> = {
 
 const DEFAULT_DATA: SectorData = {
   name: "Expertise Sectorielle",
-  hook: "L'intelligence d'organisation au service de vos enjeux.",
-  description: "CIO déploie son intelligence d'organisation au service des enjeux spécifiques de votre secteur d'activité.",
+  hook: "L'intelligence d'organisation pilotée par la DATA.",
+  description: "CIO déploie son expertise en plaçant le recueil et l'exploitation de vos données métiers au cœur de la transformation de votre secteur.",
   expertises: [
-    { icon: ShieldCheck, title: "Gouvernance & Sécurité", desc: "Maîtrise des environnements collaboratifs et sécurisation des flux de données critiques." },
-    { icon: BrainCircuit, title: "IA & Automatisation", desc: "Intégration pragmatique des technologies émergentes pour booster la performance." },
-    { icon: Workflow, title: "Processus Métiers", desc: "Optimisation et structuration des flux pour une fluidité opérationnelle maximale." }
+    { icon: ShieldCheck, title: "Gouvernance & DATA", desc: "Maîtrise des environnements collaboratifs et sécurisation des flux de données critiques." },
+    { icon: BrainCircuit, title: "IA & Intelligence Donnée", desc: "Intégration de l'IA nourrie par vos données pour booster la performance opérationnelle." },
+    { icon: Workflow, title: "Processus & Flux DATA", desc: "Optimisation des flux de travail par l'analyse systématique de vos données métiers." }
   ],
   leads: [
     {

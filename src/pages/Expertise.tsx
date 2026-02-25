@@ -12,27 +12,27 @@ export default function Expertise() {
   const expertises = [
     {
       icon: ShieldCheck,
-      title: "Gouvernance des Environnements Collaboratifs",
-      desc: "Dans des organisations de plus en plus éclatées, la maîtrise des outils (M365, Google Workspace, Slack, Notion) est un enjeu de sécurité et de clarté. Nous définissons les règles du jeu pour que la collaboration reste fluide et sécurisée.",
-      points: ["Audit de sécurité et de conformité", "Cycle de vie des espaces collaboratifs", "Politiques de partage et de droits", "Optimisation des coûts de licence"]
+      title: "Gouvernance & Sécurisation de la DATA",
+      desc: "Dans des organisations éclatées, la maîtrise des flux de données et des outils collaboratifs (M365, Google Workspace) est critique. Nous définissons une gouvernance rigoureuse pour garantir que vos données restent claires, accessibles et sécurisées.",
+      points: ["Audit de sécurité et flux de données", "Cycle de vie des espaces & données", "Politiques de partage et de droits", "Gouvernance des environnements complexes"]
     },
     {
       icon: BrainCircuit,
-      title: "Intelligence Artificielle & Automatisation",
-      desc: "L'IA n'est pas une fin en soi, mais un accélérateur d'organisation. Nous intégrons les solutions d'IA générative et d'automatisation (No-code/Low-code) au plus près de vos processus métiers pour un impact immédiat.",
-      points: ["Cadrage d'opportunités IA", "Automatisation de processus complexes", "Acculturation et formation des équipes", "Mise en place de 'Copilots' métiers"]
+      title: "IA Métier & Intelligence de la Donnée",
+      desc: "L'efficacité de l'IA dépend directement de la qualité de vos données. Nous exploitons votre DATA métier pour déployer des solutions d'IA générative et d'automatisation (No-code/Low-code) qui apportent une valeur immédiate et pertinente.",
+      points: ["Exploitation DATA pour l'IA", "Automatisation de processus complexes", "Mise en place de 'Copilots' métiers", "Acculturation à l'IA par l'usage"]
     },
     {
       icon: Workflow,
-      title: "Structuration & Intelligence des Processus",
-      desc: "La performance se joue dans la fluidité des flux. Nous analysons vos modes de fonctionnement pour identifier les goulots d'étranglement et concevoir des processus alignés sur vos objectifs stratégiques.",
-      points: ["Process Mapping & Mining", "Identification des irritants organisationnels", "Design de flux optimisés", "Pilotage de la performance (KPIs)"]
+      title: "Structuration & Analyse par les Données",
+      desc: "La performance naît de la fluidité des flux, validée par les faits. Nous utilisons le recueil et l'analyse de vos données métiers pour identifier les frictions réelles et concevoir des organisations alignées sur vos objectifs.",
+      points: ["Process Mining & Data Analysis", "Identification des irritants par les faits", "Design de flux de travail optimisés", "Pilotage de la performance par KPIs"]
     },
     {
       icon: Users,
-      title: "Accompagnement au Changement & Adoption",
-      desc: "Une transformation réussie est une transformation adoptée. Nous intervenons sur le volet humain pour garantir que les nouveaux outils et processus deviennent la norme au sein de vos équipes.",
-      points: ["Stratégie de communication interne", "Réseaux d'ambassadeurs et champions", "Parcours de formation personnalisés", "Mesure continue de l'adoption"]
+      title: "Accompagnement & Pilotage de l'Adoption",
+      desc: "Une transformation réussie est une transformation mesurée. Nous utilisons la donnée pour piloter l'adoption de vos nouveaux outils et garantir que le changement s'ancre durablement dans les usages de vos équipes.",
+      points: ["Stratégie de communication ciblée", "Réseaux d'ambassadeurs & champions", "Parcours de formation personnalisés", "Mesure DATA de l'adoption réelle"]
     }
   ];
 
@@ -45,7 +45,7 @@ export default function Expertise() {
             Domaines d'Intervention
           </h1>
           <p className="text-xl text-brand-gray leading-relaxed font-medium">
-            Nous intervenons sur les leviers critiques de votre organisation pour garantir un alignement parfait entre votre vision stratégique et votre réalité opérationnelle.
+            Nous intervenons sur les leviers critiques de votre organisation en plaçant la <span className="text-brand-night font-bold">maîtrise de la DATA</span> au cœur de chaque recommandation stratégique et opérationnelle.
           </p>
         </motion.div>
 

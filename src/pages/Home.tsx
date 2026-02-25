@@ -68,7 +68,7 @@ export default function Home() {
               className="text-lg md:text-xl text-brand-gray max-w-2xl mb-14 leading-relaxed font-medium text-balance"
             >
               CIO accompagne les organisations complexes là où la performance se joue réellement : 
-              dans la structuration des processus et la gouvernance des environnements collaboratifs.
+              dans l'exploitation de la <span className="text-brand-night font-bold">DATA métier</span>, la structuration des processus et la gouvernance des environnements collaboratifs.
             </motion.p>
             
             <motion.div 
@@ -106,9 +106,9 @@ export default function Home() {
             className="grid grid-cols-1 md:grid-cols-3 gap-10"
           >
             {[
-              { icon: Target, title: "Alignement Stratégique", desc: "Cadrage des enjeux pour garantir que chaque outil sert réellement la vision de l'entreprise." },
-              { icon: Workflow, title: "Intelligence d'Organisation", desc: "Structuration des processus et des flux pour une fluidité opérationnelle maximale." },
-              { icon: Zap, title: "Performance Durable", desc: "Mise en place de solutions pragmatiques dont l'impact est mesurable sur le long terme." }
+              { icon: Target, title: "Diagnostic par la DATA", desc: "Recueil et analyse systématique de vos données réelles pour fonder nos recommandations sur des faits indiscutables." },
+              { icon: Workflow, title: "Intelligence d'Organisation", desc: "Structuration des processus et des flux pour transformer vos données en leviers de fluidité opérationnelle." },
+              { icon: Zap, title: "IA & Performance", desc: "Déploiement de solutions d'IA optimisées par la maîtrise de vos données métiers pour un impact mesurable." }
             ].map((pillar, i) => (
               <motion.div key={i} variants={fadeIn} className="glass-card p-10 group hover:translate-y-[-8px] transition-all duration-500">
                 <div className="w-14 h-14 rounded-xl bg-brand-light flex items-center justify-center mb-8 text-brand-gray group-hover:text-brand-electric transition-colors">
@@ -148,13 +148,13 @@ export default function Home() {
               <h3 className="text-4xl md:text-5xl font-display font-extrabold text-brand-night mb-8">L'humain au cœur de la structure.</h3>
               <div className="space-y-6 text-lg text-brand-gray leading-relaxed font-medium">
                 <p>
-                  Derrière chaque organisation complexe, il y a des femmes et des hommes qui cherchent à donner le meilleur d'eux-mêmes. Notre métier n'est pas seulement technique, il est profondément humain.
+                  Derrière chaque organisation complexe, il y a des flux de données et des talents qui cherchent à donner le meilleur d'eux-mêmes. Notre métier est de réconcilier la rigueur de la DATA avec l'agilité humaine.
                 </p>
                 <p>
-                  Nous avons fondé CIO avec une conviction : la performance durable naît de la clarté. Quand les outils sont fluides et les processus transparents, les talents retrouvent leur pleine capacité d'agir.
+                  Nous avons fondé CIO avec une conviction : la performance durable naît de la clarté. Quand les données métiers sont maîtrisées, les outils deviennent des accélérateurs et les processus retrouvent leur sens.
                 </p>
                 <p className="text-brand-night font-bold">
-                  Nous intervenons à vos côtés, en immersion, pour transformer vos irritants quotidiens en leviers de croissance.
+                  Nous intervenons en immersion totale pour transformer vos données brutes en intelligence d'organisation et vos irritants en leviers de croissance.
                 </p>
               </div>
               <div className="mt-12 flex items-center gap-6">
@@ -204,10 +204,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              { icon: ShieldCheck, title: "Gouvernance Collaborative", desc: "Maîtrise et sécurisation des environnements de travail complexes pour garantir la clarté des accès et des flux." },
-              { icon: BrainCircuit, title: "Intégration de l'Intelligence", desc: "Déploiement pragmatique de solutions d'IA et d'automatisation ancrées dans la réalité de vos métiers." },
-              { icon: Workflow, title: "Structuration des Processus", desc: "Audit et refonte des modes de fonctionnement pour éliminer les frictions organisationnelles." },
-              { icon: Users, title: "Accompagnement des Équipes", desc: "Transfert de compétences et ancrage des nouveaux usages pour une autonomie durable." }
+              { icon: ShieldCheck, title: "Gouvernance & DATA", desc: "Maîtrise et sécurisation des environnements collaboratifs et des flux de données pour garantir clarté et conformité." },
+              { icon: BrainCircuit, title: "IA Métier & Exploitation", desc: "Déploiement d'IA générative et d'automatisation dopées par l'analyse et l'exploitation de votre DATA métier." },
+              { icon: Workflow, title: "Intelligence des Processus", desc: "Audit par les données (Process Mining) et refonte des modes de fonctionnement pour éliminer les frictions." },
+              { icon: Users, title: "Accompagnement & Adoption", desc: "Transfert de compétences et pilotage de l'adoption par la mesure d'impact réelle sur vos usages." }
             ].map((exp, i) => (
               <motion.div 
                 key={i}
@@ -271,10 +271,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
             {[
-              { step: "01", title: "Cadrage Stratégique", desc: "Alignement des objectifs avec les réalités de l'organisation." },
-              { step: "02", title: "Pilotage Opérationnel", desc: "Gestion rigoureuse des étapes clés de la transformation." },
-              { step: "03", title: "Déploiement Solutions", desc: "Mise en œuvre technique et intégration des outils." },
-              { step: "04", title: "Ancrage & Impact", desc: "Mesure de la performance et pérennisation des acquis." }
+              { step: "01", title: "Audit & Recueil DATA", desc: "Analyse systématique de vos données métiers pour un diagnostic objectif de l'existant." },
+              { step: "02", title: "Cadrage & IA", desc: "Conception de solutions d'IA et d'organisation fondées sur vos réalités opérationnelles." },
+              { step: "03", title: "Déploiement & Flux", desc: "Mise en œuvre technique et intégration des outils dans vos flux de données." },
+              { step: "04", title: "Mesure d'Impact", desc: "Pilotage par la donnée de la performance et pérennisation des acquis." }
             ].map((phase, i) => (
               <motion.div 
                 key={i}
