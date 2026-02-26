@@ -273,18 +273,37 @@ const Results = ({ questions, answers, onReset, onRegister }: { questions: Quest
   );
 };
 
-const RegistrationForm = ({ onSubmit }: { onSubmit: (data: { name: string, email: string, company: string }) => void }) => {
+const RegistrationForm = ({ onSubmit, score, answers }: { onSubmit: () => void, score: number, answers: Record<string, number> }) => {
   const [formData, setFormData] = useState({ name: '', email: '', company: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    // Simulate API call
-    setTimeout(() => {
-      onSubmit(formData);
+    setError(null);
+
+    try {
+      const response = await fetch('/api/register-certification', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ...formData,
+          score,
+          answers
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Erreur lors de l\'envoi. Veuillez réessayer.');
+      }
+
+      onSubmit();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Une erreur est survenue');
+    } finally {
       setIsSubmitting(false);
-    }, 1500);
+    }
   };
 
   return (
@@ -347,6 +366,10 @@ const RegistrationForm = ({ onSubmit }: { onSubmit: (data: { name: string, email
             </>
           )}
         </button>
+
+        {error && (
+          <p className="text-rose-600 text-center text-sm font-bold mt-4">{error}</p>
+        )}
       </form>
       
       <p className="mt-8 text-[10px] text-center text-brand-gray leading-relaxed">
@@ -367,7 +390,7 @@ const Success = ({ onReset }: { onReset: () => void }) => (
     </div>
     <h2 className="text-4xl font-display font-extrabold text-brand-night mb-6">Inscription validée !</h2>
     <p className="text-xl text-brand-gray mb-12 leading-relaxed">
-      Merci pour votre intérêt. Un expert de **CIO Consulting** vous contactera sous 48h pour vous transmettre les modalités de passage et votre accès à la plateforme d'examen officielle.
+      Merci pour votre intérêt. Un expert de <strong className="text-brand-night font-bold">CIO Consulting</strong> vous contactera <strong className="text-brand-night font-bold">sous 48h</strong> pour vous transmettre les modalités de passage et votre accès à la plateforme d'examen officielle.
     </p>
     <button onClick={onReset} className="btn-secondary px-10 py-5 mx-auto">
       Retour à l'accueil
@@ -380,10 +403,21 @@ const Success = ({ onReset }: { onReset: () => void }) => (
 export default function CertificationPage() {
   const [step, setStep] = useState<'landing' | 'quiz' | 'results' | 'register' | 'success'>('landing');
   const [userAnswers, setUserAnswers] = useState<Record<string, number>>({});
+  const [finalScore, setFinalScore] = useState(0);
 
   const handleStart = () => setStep('quiz');
   const handleComplete = (answers: Record<string, number>) => {
     setUserAnswers(answers);
+    
+    // Calculate score for registration
+    let totalPoints = 0;
+    let earnedPoints = 0;
+    CERTIFICATION_DATA.forEach(q => {
+      totalPoints += q.points;
+      if (answers[q.id] === q.correctIndex) earnedPoints += q.points;
+    });
+    setFinalScore(Math.round((earnedPoints / totalPoints) * 100));
+    
     setStep('results');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -397,6 +431,7 @@ export default function CertificationPage() {
   };
   const handleReset = () => {
     setUserAnswers({});
+    setFinalScore(0);
     setStep('landing');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -421,7 +456,12 @@ export default function CertificationPage() {
             />
           )}
           {step === 'register' && (
-            <RegistrationForm key="register" onSubmit={handleSuccess} />
+            <RegistrationForm 
+              key="register" 
+              onSubmit={handleSuccess} 
+              score={finalScore}
+              answers={userAnswers}
+            />
           )}
           {step === 'success' && (
             <Success key="success" onReset={handleReset} />

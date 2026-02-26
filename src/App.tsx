@@ -11,6 +11,7 @@ import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 import SectorDetail from './pages/SectorDetail';
 import Certification from './pages/Certification';
+import FullExam from './pages/FullExam';
 
 export default function App() {
   const basename = import.meta.env.MODE === 'production' ? '/cio' : '';
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="secteurs/:slug" element={<SectorDetail />} />
           <Route path="certification" element={<Certification />} />
         </Route>
+        <Route path="examen-final-ia" element={<FullExam />} />
       </Routes>
     </BrowserRouter>
   );
