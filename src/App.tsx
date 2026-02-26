@@ -10,6 +10,7 @@ import Expertise from './pages/Expertise';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 import SectorDetail from './pages/SectorDetail';
+import Certification from './pages/Certification';
 
 export default function App() {
   const basename = import.meta.env.MODE === 'production' ? '/cio' : '';
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="carrieres" element={<Careers />} />
           <Route path="contact" element={<Contact />} />
           <Route path="secteurs/:slug" element={<SectorDetail />} />
+          <Route path="certification" element={<Certification />} />
         </Route>
       </Routes>
     </BrowserRouter>

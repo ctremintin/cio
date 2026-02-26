@@ -46,6 +46,7 @@ export default function Layout() {
 
   const navLinks = [
     { name: 'Expertises', path: '/expertises' },
+    { name: 'Certification', path: '/certification' },
     { name: 'Secteurs', path: '/#secteurs' },
     { name: 'Méthode', path: '/#methode' },
     { name: 'Références', path: '/#references' },
@@ -152,6 +153,7 @@ export default function Layout() {
                 <li><Link to="/expertises" className="hover:text-white transition-colors">IA & Automatisation</Link></li>
                 <li><Link to="/expertises" className="hover:text-white transition-colors">Gouvernance</Link></li>
                 <li><Link to="/expertises" className="hover:text-white transition-colors">Conduite du changement</Link></li>
+                <li><Link to="/certification" className="hover:text-white transition-colors">Certification IA Advanced</Link></li>
               </ul>
             </div>
             <div>

@@ -76,11 +76,11 @@ export default function Contact() {
             <div className="p-10 glass-card">
               <h3 className="text-lg font-display font-bold text-brand-night mb-8 uppercase tracking-widest text-xs">Contact Direct</h3>
               <div className="space-y-8">
-                <a href="mailto:contact@cio-conseil.fr" className="flex items-center gap-5 group">
+                <a href="mailto:contact@dio-conseil.fr" className="flex items-center gap-5 group">
                   <div className="w-12 h-12 rounded-xl bg-brand-light flex items-center justify-center text-brand-night group-hover:bg-brand-electric group-hover:text-white transition-all">
                     <Mail strokeWidth={1.5} className="w-6 h-6" />
                   </div>
-                  <span className="text-brand-gray text-sm font-bold group-hover:text-brand-night transition-colors">contact@cio-conseil.fr</span>
+                  <span className="text-brand-gray text-sm font-bold group-hover:text-brand-night transition-colors">contact@dio-conseil.fr</span>
                 </a>
                 <div className="flex items-center gap-5 group">
                   <div className="w-12 h-12 rounded-xl bg-brand-light flex items-center justify-center text-brand-night">

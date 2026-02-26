@@ -134,7 +134,7 @@ const SECTORS_DATA: Record<string, SectorData> = {
 const DEFAULT_DATA: SectorData = {
   name: "Expertise Sectorielle",
   hook: "L'intelligence d'organisation pilotée par la DATA.",
-  description: "CIO déploie son expertise en plaçant le recueil et l'exploitation de vos données métiers au cœur de la transformation de votre secteur.",
+  description: "DIO déploie son expertise en plaçant le recueil et l'exploitation de vos données métiers au cœur de la transformation de votre secteur.",
   expertises: [
     { icon: ShieldCheck, title: "Gouvernance & DATA", desc: "Maîtrise des environnements collaboratifs et sécurisation des flux de données critiques." },
     { icon: BrainCircuit, title: "IA & Intelligence Donnée", desc: "Intégration de l'IA nourrie par vos données pour booster la performance opérationnelle." },

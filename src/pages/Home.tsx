@@ -1,13 +1,13 @@
 import { useEffect } from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, ChevronRight, Target, Users, Zap, ShieldCheck, BrainCircuit, Workflow } from 'lucide-react';
+import { ArrowRight, ChevronRight, Target, Users, Zap, ShieldCheck, BrainCircuit, Workflow, Award, Brain } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true, margin: "-100px" },
-  transition: { duration: 0.6, ease: "easeOut" }
+  transition: { duration: 0.6 }
 };
 
 const staggerContainer = {
@@ -386,6 +386,91 @@ export default function Home() {
               <p className="text-brand-gray text-sm leading-relaxed max-w-md">
                 Spécialiste de l'intelligence d'organisation et des technologies collaboratives. Cédric pilote l'intégration pragmatique des solutions d'IA et la structuration des flux de travail.
               </p>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* NEW SECTION: CERTIFICATION IA ADVANCED */}
+      <section className="py-32 bg-brand-night relative overflow-hidden">
+        <div className="absolute inset-0 opacity-20">
+          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_50%,#1F5EFF_0%,transparent_50%)]" />
+        </div>
+        <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <motion.div {...fadeIn}>
+              <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-brand-electric/10 border border-brand-electric/20 text-brand-electric text-[10px] font-bold uppercase tracking-[0.2em] mb-8">
+                <Award className="w-4 h-4" />
+                Certification
+              </div>
+              <h2 className="text-4xl md:text-6xl font-display font-extrabold text-white mb-8 leading-tight">
+                Testez votre niveau <span className="text-brand-electric">IA Advanced</span>.
+              </h2>
+              <p className="text-lg text-brand-gray mb-10 leading-relaxed font-medium">
+                Découvrez le niveau d'exigence de notre certification interne à travers ce test d'exemple conçu pour les décideurs et experts.
+              </p>
+              <Link to="/certification" className="btn-primary px-10 py-5 text-base shadow-xl shadow-brand-electric/20">
+                Lancer le test d'exemple
+                <ArrowRight className="w-5 h-5" />
+              </Link>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              className="relative"
+            >
+              <div className="glass-card p-8 md:p-12 border-white/10 bg-white/5 backdrop-blur-xl">
+                <div className="flex items-center justify-between mb-12">
+                  <div className="flex items-center gap-4">
+                    <div className="w-12 h-12 rounded-full bg-brand-electric flex items-center justify-center">
+                      <Brain className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-white font-bold">Aperçu Certification</p>
+                      <p className="text-brand-gray text-[10px] uppercase tracking-widest">Test d'exemple</p>
+                    </div>
+                  </div>
+                  <div className="text-brand-electric font-display font-extrabold text-2xl">80+</div>
+                </div>
+                
+                <div className="space-y-6">
+                  {[
+                    { label: "Architecture LLM & RAG", val: 92 },
+                    { label: "Gouvernance & Sécurité", val: 88 },
+                    { label: "Discernement Stratégique", val: 95 }
+                  ].map((stat, i) => (
+                    <div key={i} className="space-y-2">
+                      <div className="flex justify-between text-[10px] font-bold uppercase tracking-widest text-brand-gray">
+                        <span>{stat.label}</span>
+                        <span>{stat.val}%</span>
+                      </div>
+                      <div className="h-1 w-full bg-white/10 rounded-full overflow-hidden">
+                        <motion.div 
+                          initial={{ width: 0 }}
+                          whileInView={{ width: `${stat.val}%` }}
+                          transition={{ duration: 1.5, delay: 0.5 }}
+                          className="h-full bg-brand-electric"
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                
+                <div className="mt-12 pt-8 border-t border-white/10 flex items-center justify-between">
+                  <span className="text-[10px] font-bold text-brand-gray uppercase tracking-widest">Seuil de réussite : 70%</span>
+                  <div className="flex -space-x-2">
+                    {[1, 2, 3].map(i => (
+                      <div key={i} className="w-6 h-6 rounded-full border-2 border-brand-night bg-brand-light" />
+                    ))}
+                  </div>
+                </div>
+              </div>
+              
+              {/* Decorative elements */}
+              <div className="absolute -top-6 -right-6 w-24 h-24 bg-brand-electric/20 rounded-full blur-2xl" />
+              <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-brand-electric/10 rounded-full blur-3xl" />
             </motion.div>
           </div>
         </div>

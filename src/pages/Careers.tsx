@@ -27,10 +27,10 @@ export default function Careers() {
           </div>
         </motion.div>
 
-        {/* Why CIO? */}
+        {/* Why DIO? */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-20 mb-32">
           <div>
-            <h2 className="text-3xl font-display font-bold text-brand-night mb-12">Pourquoi CIO ?</h2>
+            <h2 className="text-3xl font-display font-bold text-brand-night mb-12">Pourquoi DIO ?</h2>
             <div className="space-y-12">
               {[
                 { icon: Star, title: "Culture d'Excellence", desc: "Travaillez sur des missions à fort enjeu pour des organisations complexes où votre impact est direct." },
@@ -68,7 +68,7 @@ export default function Careers() {
             </ul>
             <div className="mt-14 pt-10 border-t border-brand-night/10">
               <p className="text-brand-gray text-base italic leading-relaxed">
-                "Chez CIO, nous ne subissons pas la transformation, nous la concevons."
+                "Chez DIO, nous ne subissons pas la transformation, nous la concevons par la donnée."
               </p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function Careers() {
           <p className="text-lg text-brand-gray max-w-2xl mx-auto mb-14">
             Envoyez-nous votre parcours et expliquez-nous comment vous envisagez l'intelligence d'organisation.
           </p>
-          <a href="mailto:recrutement@cio-conseil.fr" className="btn-primary px-12 py-5 text-base bg-white text-brand-night hover:bg-brand-light">
+          <a href="mailto:recrutement@dio-conseil.fr" className="btn-primary px-12 py-5 text-base bg-white text-brand-night hover:bg-brand-light">
             Candidature spontanée <ArrowRight className="w-5 h-5" />
           </a>
         </motion.div>
